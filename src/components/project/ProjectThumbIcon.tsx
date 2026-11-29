@@ -14,12 +14,6 @@ interface ProjectThumbIconProps {
   type: ProjectThumbType;
   className?: string;
 }
-
-/**
- * Dulu fungsi `renderIcon(type, className)` di page.tsx, dipakai di 2 tempat
- * (card grid Projects & halaman ProjectDetail). Sekarang 1 komponen dipakai ulang
- * di keduanya alih-alih 2 salinan switch-case.
- */
 export function ProjectThumbIcon({ type, className }: ProjectThumbIconProps) {
   const Icon = THUMB_ICON_MAP[type] ?? Settings;
   return <Icon className={className} />;

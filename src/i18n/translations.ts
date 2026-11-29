@@ -60,7 +60,7 @@ export const TRANSLATIONS: Record<LangCode, Translation> = {
           capabilities: ['Supply Chain Analysis', 'Material Planning', 'MRP', 'Lot-Sizing', 'Distribution Analysis'],
           applicationAreas: ['Production Planning', 'Inventory', 'Distribution', 'Logistics'],
           evidence: ['MRP Lot-Sizing Tool', 'Distribution Analysis', 'LPG Distribution'],
-          relatedProjects: ['mrp-lot-sizing-automator', 'lpg-distribution-gvrp-optimization']
+          relatedProjects: ['material-ledger-prep-room', 'mrp-lot-sizing-automator', 'lpg-distribution-gvrp-optimization']
         },
         {
           title: 'Data-Driven Analysis',
@@ -87,6 +87,7 @@ export const TRANSLATIONS: Record<LangCode, Translation> = {
           applicationAreas: ['Academic Operations', 'Laboratory Governance', 'Administrative Workflows'],
           evidence: ['Academic Live-Sync Dashboard', 'Evaluation Portal', 'Governance Dashboard'],
           relatedProjects: [
+            'material-ledger-prep-room',
             'presentation-exam-evaluation-portal',
             'governance-finance-dashboard',
             'academic-live-sync-web-app',
@@ -244,7 +245,7 @@ export const TRANSLATIONS: Record<LangCode, Translation> = {
           capabilities: ['Supply Chain Analysis', 'Material Planning', 'MRP', 'Lot-Sizing', 'Distribution Analysis'],
           applicationAreas: ['Production Planning', 'Inventory', 'Distribution', 'Logistics'],
           evidence: ['MRP Lot-Sizing Tool', 'Distribution Analysis', 'LPG Distribution'],
-          relatedProjects: ['mrp-lot-sizing-automator', 'lpg-distribution-gvrp-optimization']
+          relatedProjects: ['material-ledger-prep-room', 'mrp-lot-sizing-automator', 'lpg-distribution-gvrp-optimization']
         },
         {
           title: 'Data-Driven Analysis',
@@ -271,6 +272,7 @@ export const TRANSLATIONS: Record<LangCode, Translation> = {
           applicationAreas: ['Academic Operations', 'Laboratory Governance', 'Administrative Workflows'],
           evidence: ['Academic Live-Sync Dashboard', 'Evaluation Portal', 'Governance Dashboard'],
           relatedProjects: [
+            'material-ledger-prep-room',
             'presentation-exam-evaluation-portal',
             'governance-finance-dashboard',
             'academic-live-sync-web-app',

@@ -10,6 +10,54 @@ const image = (src: string, id: string, en: string): ProjectImage => ({
 
 export const PROJECTS: Project[] = [
   {
+    slug: 'material-ledger-prep-room',
+    title: 'Production Material Planner — Prep Room',
+    category: 'automation',
+    status: 'active',
+    period: 'Nov 2026',
+    summary: text(
+      'Aplikasi web statis untuk menghitung kebutuhan bahan baku produksi, memproyeksikan kecukupan stok 4 minggu, dan menjadwalkan permintaan barang (Bon) ke gudang secara otomatis.',
+      'A static web app for calculating production material requirements, projecting 4-week stock sufficiency, and automatically scheduling warehouse requisition (Bon) requests.',
+    ),
+    problem: text(
+      'Perhitungan kebutuhan bahan baku harian, pelacakan selisih stok fisik, dan penjadwalan permintaan barang (Bon) ke gudang yang dilakukan manual rawan selisih hitung dan keterlambatan pengadaan.',
+      'Manual daily material requirement calculations, physical stock variance tracking, and warehouse requisition (Bon) scheduling are prone to miscalculations and late procurement.',
+    ),
+    approach: text(
+      'Membangun antarmuka Technical Ledger dengan Vanilla JS (ES6+) tanpa build step yang mencakup kalkulator harian, horizon proyeksi 4 minggu dengan penjadwalan Bon mundur berbasis lead time dan pembulatan kemasan, ekspor PDF (jsPDF), serta mode Demo (localStorage) dan Live (Google Apps Script + Google Sheets).',
+      'Built a zero-build Technical Ledger interface in Vanilla JS (ES6+) featuring a daily calculator, a 4-week projection horizon with lead-time backward Bon scheduling and packaging rounding, client-side PDF export (jsPDF), and Demo (localStorage) plus Live (Google Apps Script + Google Sheets) modes.',
+    ),
+    metrics: [
+      {
+        label: text('Horizon proyeksi stok', 'Stock projection horizon'),
+        value: '4 Weeks',
+        detail: text(
+          'Kalender kerja Senin–Sabtu dengan penjadwalan Bon mundur sesuai lead time dan pembulatan kapasitas kemasan.',
+          'Mon–Sat work calendar with lead-time backward Bon scheduling and packaging capacity rounding.',
+        ),
+      },
+      {
+        label: text('Mode operasi', 'Operating modes'),
+        value: 'Demo & Live',
+        detail: text(
+          'Simulasi lokal di browser (localStorage) serta integrasi Google Apps Script dan Google Sheets.',
+          'Local browser simulation (localStorage) plus Google Apps Script and Google Sheets integration.',
+        ),
+      },
+    ],
+    stack: ['Vanilla JS (ES6+)', 'HTML5 / CSS3', 'jsPDF', 'Google Apps Script', 'Google Sheets'],
+    images: [
+      image('/projects/material-ledger-prep-room/1.png', 'Tampilan dashboard utama', 'Map dashboard'),
+      image('/projects/material-ledger-prep-room/2.png', 'Tampilan kalkulator stok', 'Kalkulator stok'),
+      image('/projects/material-ledger-prep-room/3.png', 'Tampilan penjadwalan bon', 'Penjadwalan produksi'),
+    ],
+    links: {
+      github: 'https://github.com/Dickyai/material-ledger',
+      live: 'https://dickyai.github.io/material-ledger/',
+    },
+    thumbType: 'database',
+  },
+  {
     slug: 'mrp-lot-sizing-automator',
     title: 'MRP Lot-Sizing Automator',
     category: 'automation',
